@@ -305,9 +305,4 @@ export {
 } from './terminal-filter-bar'
 export { TerminalStackTrace, type TerminalStackTraceProps } from './terminal-stack-trace'
 export { TerminalJsonLine, type TerminalJsonLineProps } from './terminal-json-line'
-export {
-  TerminalAnsi,
-  parseAnsi,
-  type TerminalAnsiProps,
-  type AnsiSpan,
-} from './terminal-ansi'
+export { TerminalAnsi, parseAnsi, type TerminalAnsiProps, type AnsiSpan } from './terminal-ansi'
